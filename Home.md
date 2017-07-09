@@ -1,4 +1,6 @@
 Welcome to the soundwave wiki!
 
-[[Architecture]]
+* [[Architecture]]
+
+* [[Multiple Regions Support]]
 
