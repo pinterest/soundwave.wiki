@@ -4,3 +4,5 @@ Welcome to the soundwave wiki!
 
 * [[Multiple Regions Support]]
 
+* [[Extend the instance schema]]
+
