@@ -1,1 +1,1 @@
-![Architecture Diagram](https://github.com/pinterest/soundwave/blob/master/resources/soundwavearch.jpg)
+![Architecture Diagram](https://cdn-images-1.medium.com/max/1600/1*flCL_1aFptAslujrbguaUQ.png)
