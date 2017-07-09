@@ -1,0 +1,1 @@
+If you have instances crossing different AWS regions, the solution is to have multiple worker processes running and each worker is only responsible for one region.
