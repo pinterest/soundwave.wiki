@@ -1,0 +1,1 @@
+The instance schema can be extended by creating your own factory class inheriting from _AbstractEsInstanceFactory_ 
